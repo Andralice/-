@@ -1,0 +1,10 @@
+{
+  "total_mw": 29.4,
+  "total_duration": 20,
+  "cabinet_power": [[12, 449], [22, 449], [26, 448]],
+  "it_transformers": [["2.5", 22]],
+  "power_transformers": [],
+  "hybrid_transformers": [["2.5", 14]],
+  "total_cabinets": 1346,
+  "ac_type": "风冷"
+}
